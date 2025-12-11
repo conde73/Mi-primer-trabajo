@@ -1,0 +1,88 @@
+/*primary: #606c38
+secundary: #386641
+danger: #da2c38
+info: #fb8500*/
+
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+.container{
+    width: 95%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    /*background-color: aqua;*/
+}
+
+.mt-2{
+    margin-top: 2rem;
+}
+
+.btn{
+   text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;
+    padding: 0.5em;
+    margin: 0 0.1em;
+    border-radius: 0.5em;
+}
+
+.btn-primary{    
+    background-color: #606c38;
+    color: white;
+}
+
+.btn-secondary{
+    background-color: #386641;
+    color: white;
+}
+
+.btn-danger{
+     background-color:  #da2c38;
+    color: black;
+}
+
+.btn-info{
+    background-color: #fb8500;
+    color: black;
+}
+
+.logo{
+    display: block;
+    padding: 1em;
+    font-size: 3rem;
+    text-decoration: none;
+    text-align: center;
+    background-color: #606c38;
+}
+
+.card{
+    width: 20rem;
+    background-color: #606c38 ;
+    overflow: hidden;
+    color: white;
+    border-radius: 0.5rem;
+}
+
+.card-img{
+    width: 100%;
+}
+
+.card-body{
+    padding: 1em;
+
+}
+
+.card-body h5{
+    font-size: 1.5rem;
+    margin: 1em 0;
+    font-weight: 900;
+}
+
+.card-body p {
+    font-weight: 300;
+}

@@ -1,0 +1,30 @@
+h1{
+    color: aqua;
+    font-size: 50px;
+}
+p{
+    color: #79d0a9;
+    background-color: #c70039;
+}
+h3{
+    color: rgb(105, 59, 190);
+}
+
+h4{
+    color: rgba(44, 118, 204, 0.452);
+}
+
+#encabezado-seis{
+   color: red;
+}
+#encabezado-uno{
+    color: blue;
+}
+
+.text-danger{
+    color: red;
+}
+
+.bg-blue{
+    background-color: blue;
+}
